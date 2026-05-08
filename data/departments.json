@@ -1,0 +1,22 @@
+[
+  {
+    "departmentId": "DEPT-102",
+    "name": "Information Technology",
+    "description": "Software development, IT infrastructure, and technical support"
+  },
+  {
+    "departmentId": "DEPT-103",
+    "name": "Finance",
+    "description": "Budgeting, accounting, payroll processing, and financial planning"
+  },
+  {
+    "departmentId": "DEPT-104",
+    "name": "Marketing",
+    "description": "Brand awareness, campaigns, and market research"
+  },
+  {
+    "departmentId": "DEPT-105",
+    "name": "Operations",
+    "description": "Day-to-day business operations and logistics"
+  }
+]

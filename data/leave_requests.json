@@ -1,0 +1,32 @@
+[
+  {
+    "leaveId": "LV-3001",
+    "employeeId": "EMP-1003",
+    "leaveType": "SICK",
+    "startDate": "2026-05-05",
+    "endDate": "2026-05-05",
+    "reason": "Feeling unwell",
+    "status": "APPROVED",
+    "appliedDate": "2026-05-05"
+  },
+  {
+    "leaveId": "LV-3002",
+    "employeeId": "EMP-1006",
+    "leaveType": "CASUAL",
+    "startDate": "2026-05-05",
+    "endDate": "2026-05-06",
+    "reason": "Personal work",
+    "status": "APPROVED",
+    "appliedDate": "2026-05-05"
+  },
+  {
+    "leaveId": "LV-3003",
+    "employeeId": "EMP-1002",
+    "leaveType": "EARNED",
+    "startDate": "2026-05-10",
+    "endDate": "2026-05-15",
+    "reason": "Family vacation",
+    "status": "PENDING",
+    "appliedDate": "2026-05-05"
+  }
+]

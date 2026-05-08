@@ -1,0 +1,79 @@
+[
+  {
+    "roleId": "ROLE-201",
+    "title": "HR Manager",
+    "departmentId": "DEPT-101",
+    "defaultBaseSalary": 85000.0,
+    "description": "Leads HR"
+  },
+  {
+    "roleId": "ROLE-202",
+    "title": "Recruiter",
+    "departmentId": "DEPT-101",
+    "defaultBaseSalary": 55000.0,
+    "description": "Talent acquisition"
+  },
+  {
+    "roleId": "ROLE-203",
+    "title": "Tech Lead",
+    "departmentId": "DEPT-102",
+    "defaultBaseSalary": 120000.0,
+    "description": "Leads technical teams"
+  },
+  {
+    "roleId": "ROLE-204",
+    "title": "Senior Developer",
+    "departmentId": "DEPT-102",
+    "defaultBaseSalary": 95000.0,
+    "description": "Experienced developer"
+  },
+  {
+    "roleId": "ROLE-205",
+    "title": "Junior Developer",
+    "departmentId": "DEPT-102",
+    "defaultBaseSalary": 55000.0,
+    "description": "Entry-level developer"
+  },
+  {
+    "roleId": "ROLE-206",
+    "title": "System Administrator",
+    "departmentId": "DEPT-102",
+    "defaultBaseSalary": 70000.0,
+    "description": "IT infrastructure"
+  },
+  {
+    "roleId": "ROLE-207",
+    "title": "Finance Manager",
+    "departmentId": "DEPT-103",
+    "defaultBaseSalary": 90000.0,
+    "description": "Financial operations"
+  },
+  {
+    "roleId": "ROLE-208",
+    "title": "Accountant",
+    "departmentId": "DEPT-103",
+    "defaultBaseSalary": 60000.0,
+    "description": "Accounting tasks"
+  },
+  {
+    "roleId": "ROLE-209",
+    "title": "Marketing Manager",
+    "departmentId": "DEPT-104",
+    "defaultBaseSalary": 80000.0,
+    "description": "Marketing strategy"
+  },
+  {
+    "roleId": "ROLE-210",
+    "title": "Content Writer",
+    "departmentId": "DEPT-104",
+    "defaultBaseSalary": 45000.0,
+    "description": "Marketing content"
+  },
+  {
+    "roleId": "ROLE-211",
+    "title": "Operations Manager",
+    "departmentId": "DEPT-105",
+    "defaultBaseSalary": 85000.0,
+    "description": "Manages operations"
+  }
+]

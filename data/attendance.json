@@ -1,0 +1,302 @@
+[
+  {
+    "attendanceId": "ATT-5001",
+    "employeeId": "EMP-1001",
+    "date": "2026-05-05",
+    "status": "PRESENT"
+  },
+  {
+    "attendanceId": "ATT-5002",
+    "employeeId": "EMP-1001",
+    "date": "2026-05-04",
+    "status": "PRESENT"
+  },
+  {
+    "attendanceId": "ATT-5003",
+    "employeeId": "EMP-1001",
+    "date": "2026-05-03",
+    "status": "ABSENT"
+  },
+  {
+    "attendanceId": "ATT-5004",
+    "employeeId": "EMP-1001",
+    "date": "2026-05-02",
+    "status": "PRESENT"
+  },
+  {
+    "attendanceId": "ATT-5005",
+    "employeeId": "EMP-1001",
+    "date": "2026-05-01",
+    "status": "PRESENT"
+  },
+  {
+    "attendanceId": "ATT-5006",
+    "employeeId": "EMP-1002",
+    "date": "2026-05-05",
+    "status": "PRESENT"
+  },
+  {
+    "attendanceId": "ATT-5007",
+    "employeeId": "EMP-1002",
+    "date": "2026-05-04",
+    "status": "PRESENT"
+  },
+  {
+    "attendanceId": "ATT-5008",
+    "employeeId": "EMP-1002",
+    "date": "2026-05-03",
+    "status": "PRESENT"
+  },
+  {
+    "attendanceId": "ATT-5009",
+    "employeeId": "EMP-1002",
+    "date": "2026-05-02",
+    "status": "PRESENT"
+  },
+  {
+    "attendanceId": "ATT-5010",
+    "employeeId": "EMP-1002",
+    "date": "2026-05-01",
+    "status": "PRESENT"
+  },
+  {
+    "attendanceId": "ATT-5011",
+    "employeeId": "EMP-1003",
+    "date": "2026-05-05",
+    "status": "ABSENT"
+  },
+  {
+    "attendanceId": "ATT-5012",
+    "employeeId": "EMP-1003",
+    "date": "2026-05-04",
+    "status": "PRESENT"
+  },
+  {
+    "attendanceId": "ATT-5013",
+    "employeeId": "EMP-1003",
+    "date": "2026-05-03",
+    "status": "PRESENT"
+  },
+  {
+    "attendanceId": "ATT-5014",
+    "employeeId": "EMP-1003",
+    "date": "2026-05-02",
+    "status": "ABSENT"
+  },
+  {
+    "attendanceId": "ATT-5015",
+    "employeeId": "EMP-1003",
+    "date": "2026-05-01",
+    "status": "PRESENT"
+  },
+  {
+    "attendanceId": "ATT-5016",
+    "employeeId": "EMP-1004",
+    "date": "2026-05-05",
+    "status": "PRESENT"
+  },
+  {
+    "attendanceId": "ATT-5017",
+    "employeeId": "EMP-1004",
+    "date": "2026-05-04",
+    "status": "PRESENT"
+  },
+  {
+    "attendanceId": "ATT-5018",
+    "employeeId": "EMP-1004",
+    "date": "2026-05-03",
+    "status": "ABSENT"
+  },
+  {
+    "attendanceId": "ATT-5019",
+    "employeeId": "EMP-1004",
+    "date": "2026-05-02",
+    "status": "PRESENT"
+  },
+  {
+    "attendanceId": "ATT-5020",
+    "employeeId": "EMP-1004",
+    "date": "2026-05-01",
+    "status": "PRESENT"
+  },
+  {
+    "attendanceId": "ATT-5021",
+    "employeeId": "EMP-1005",
+    "date": "2026-05-05",
+    "status": "PRESENT"
+  },
+  {
+    "attendanceId": "ATT-5022",
+    "employeeId": "EMP-1005",
+    "date": "2026-05-04",
+    "status": "PRESENT"
+  },
+  {
+    "attendanceId": "ATT-5023",
+    "employeeId": "EMP-1005",
+    "date": "2026-05-03",
+    "status": "PRESENT"
+  },
+  {
+    "attendanceId": "ATT-5024",
+    "employeeId": "EMP-1005",
+    "date": "2026-05-02",
+    "status": "PRESENT"
+  },
+  {
+    "attendanceId": "ATT-5025",
+    "employeeId": "EMP-1005",
+    "date": "2026-05-01",
+    "status": "PRESENT"
+  },
+  {
+    "attendanceId": "ATT-5026",
+    "employeeId": "EMP-1006",
+    "date": "2026-05-05",
+    "status": "ABSENT"
+  },
+  {
+    "attendanceId": "ATT-5027",
+    "employeeId": "EMP-1006",
+    "date": "2026-05-04",
+    "status": "HALF_DAY"
+  },
+  {
+    "attendanceId": "ATT-5028",
+    "employeeId": "EMP-1006",
+    "date": "2026-05-03",
+    "status": "PRESENT"
+  },
+  {
+    "attendanceId": "ATT-5029",
+    "employeeId": "EMP-1006",
+    "date": "2026-05-02",
+    "status": "ABSENT"
+  },
+  {
+    "attendanceId": "ATT-5030",
+    "employeeId": "EMP-1006",
+    "date": "2026-05-01",
+    "status": "PRESENT"
+  },
+  {
+    "attendanceId": "ATT-5031",
+    "employeeId": "EMP-1007",
+    "date": "2026-05-05",
+    "status": "PRESENT"
+  },
+  {
+    "attendanceId": "ATT-5032",
+    "employeeId": "EMP-1007",
+    "date": "2026-05-04",
+    "status": "PRESENT"
+  },
+  {
+    "attendanceId": "ATT-5033",
+    "employeeId": "EMP-1007",
+    "date": "2026-05-03",
+    "status": "PRESENT"
+  },
+  {
+    "attendanceId": "ATT-5034",
+    "employeeId": "EMP-1007",
+    "date": "2026-05-02",
+    "status": "PRESENT"
+  },
+  {
+    "attendanceId": "ATT-5035",
+    "employeeId": "EMP-1007",
+    "date": "2026-05-01",
+    "status": "PRESENT"
+  },
+  {
+    "attendanceId": "ATT-5036",
+    "employeeId": "EMP-1008",
+    "date": "2026-05-05",
+    "status": "PRESENT"
+  },
+  {
+    "attendanceId": "ATT-5037",
+    "employeeId": "EMP-1008",
+    "date": "2026-05-04",
+    "status": "PRESENT"
+  },
+  {
+    "attendanceId": "ATT-5038",
+    "employeeId": "EMP-1008",
+    "date": "2026-05-03",
+    "status": "PRESENT"
+  },
+  {
+    "attendanceId": "ATT-5039",
+    "employeeId": "EMP-1008",
+    "date": "2026-05-02",
+    "status": "PRESENT"
+  },
+  {
+    "attendanceId": "ATT-5040",
+    "employeeId": "EMP-1008",
+    "date": "2026-05-01",
+    "status": "PRESENT"
+  },
+  {
+    "attendanceId": "ATT-5041",
+    "employeeId": "EMP-1009",
+    "date": "2026-05-05",
+    "status": "PRESENT"
+  },
+  {
+    "attendanceId": "ATT-5042",
+    "employeeId": "EMP-1009",
+    "date": "2026-05-04",
+    "status": "ABSENT"
+  },
+  {
+    "attendanceId": "ATT-5043",
+    "employeeId": "EMP-1009",
+    "date": "2026-05-03",
+    "status": "PRESENT"
+  },
+  {
+    "attendanceId": "ATT-5044",
+    "employeeId": "EMP-1009",
+    "date": "2026-05-02",
+    "status": "PRESENT"
+  },
+  {
+    "attendanceId": "ATT-5045",
+    "employeeId": "EMP-1009",
+    "date": "2026-05-01",
+    "status": "HALF_DAY"
+  },
+  {
+    "attendanceId": "ATT-5046",
+    "employeeId": "EMP-1010",
+    "date": "2026-05-05",
+    "status": "PRESENT"
+  },
+  {
+    "attendanceId": "ATT-5047",
+    "employeeId": "EMP-1010",
+    "date": "2026-05-04",
+    "status": "PRESENT"
+  },
+  {
+    "attendanceId": "ATT-5048",
+    "employeeId": "EMP-1010",
+    "date": "2026-05-03",
+    "status": "PRESENT"
+  },
+  {
+    "attendanceId": "ATT-5049",
+    "employeeId": "EMP-1010",
+    "date": "2026-05-02",
+    "status": "PRESENT"
+  },
+  {
+    "attendanceId": "ATT-5050",
+    "employeeId": "EMP-1010",
+    "date": "2026-05-01",
+    "status": "PRESENT"
+  }
+]
